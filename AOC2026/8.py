@@ -26,4 +26,27 @@ while len(password) < start + length:
     # print(len(password)/100000000000000)
     
 print(password[start:(start+length)])
+
+##############################################################################
+
+def return_letter(idx):
+    
+    while idx > len(seed):
+        # Identify batch and position
+        N = 0
+        l = len(seed)
+        while l < idx:
+            N = N +1
+            l = l + N
+        n = idx - ( l - N)
+        
+        idx = 2*N -n
+ 
+    return seed[idx-1]
+
+res = [return_letter(i) for i in range(start + 100000000000000+1,start + 100000000000000+1 + length)]
+res_ = ''
+for i in res:
+    res_ = res_+i
+print(res_)
     
